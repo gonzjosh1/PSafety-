@@ -10,7 +10,7 @@ We use traffic injuries, criminal activity, and fire incidents to identify the s
 |---|---|---|
 | Joshua Gonzalez | jog360@pitt.edu | [pedestrian_crashes.ipynb](pedestrian_crashes.ipynb) |
 | Ali Yasin | asy76@pitt.edu | [Safety_Analysis.ipynb](Safety_Analysis.ipynb) |
-| Muhammad Sayyad | MUS17@pitt.edu | [fire_incidents.ipynb](fire_incidents.ipynb) |
+| Muhammad Sayyad | mus17@pitt.edu | [fire_incidents.ipynb](fire_incidents.ipynb) |
 **Shared group notebook:** [Group_Safety_Analysis.ipynb](Group_Safety_Analysis.ipynb), with contributions from all three members.
 
 ## Datasets
